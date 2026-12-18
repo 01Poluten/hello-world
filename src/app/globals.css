@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%; --foreground: 240 10% 4%; --surface: 0 0% 98%;
+  --border: 240 6% 90%; --muted: 240 4% 40%;
+  --primary: 161 94% 30%; --primary-foreground: 0 0% 100%; --destructive: 0 72% 45%;
+}
+.dark {
+  --background: 0 0% 4%; --foreground: 0 0% 98%; --surface: 0 0% 9%;
+  --border: 240 4% 16%; --muted: 240 5% 65%;
+  --primary: 160 84% 39%; --primary-foreground: 0 0% 4%; --destructive: 0 84% 65%;
+}
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground antialiased; }
+}
